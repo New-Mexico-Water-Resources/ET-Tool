@@ -1,3 +1,7 @@
+## 1.44.0 (2026-12-09)
+### Bug Fixes
+- Fixes figure generation failing for regions with z coordinates
+
 ## 1.43.0 (2026-11-25)
 ### Bug Fixes
 - Supports more generic geojson/shapefile properties (fixes bug on Properties accordion for active job)
