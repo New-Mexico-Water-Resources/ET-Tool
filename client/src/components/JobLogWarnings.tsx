@@ -87,7 +87,7 @@ export function JobLogWarningsModal({
         <Box sx={{ display: "flex", alignItems: "center", flexShrink: 0, mb: 1, gap: 1, minWidth: 0 }}>
           <WarningAmberIcon sx={{ color: "var(--st-warning-amber, #ed6c02)", flexShrink: 0 }} />
           <Typography variant="h6" component="h2" sx={{ minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
-            {jobName ? `${jobName} — ` : ""}Result warnings ({warnings.length})
+            {jobName ? `${jobName} ` : ""}Result warnings ({warnings.length})
           </Typography>
           <IconButton onClick={onClose} sx={{ marginLeft: "auto", flexShrink: 0 }} aria-label="Close warnings">
             <CloseIcon />
